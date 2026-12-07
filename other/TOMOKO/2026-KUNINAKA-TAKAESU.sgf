@@ -1,5 +1,5 @@
 
-(;FF[4]AP[GOWrite:3.2.1]SZ[19]CA[UTF-8]GM[1]ST[2]PB[ ]PW[ ]PM[2]FG[259:]GN[ ]
+(;GM[1]CA[UTF-8]AP[GOWrite:3.2.1]FF[4]ST[2]SZ[19]PB[ ]PM[2]FG[259:]PW[ ]GN[ ]
 ;B[pd];W[dc];B[dq];W[qq];B[ce];W[ed];B[nc];W[do]
 (
 ;B[co];W[cn];B[cp];W[dn];B[fq];W[ch];B[ee];W[fe];B[ef];W[cd]
@@ -8,7 +8,35 @@
 (
 ;B[fg]
 (
-;W[hd];B[di];W[cj];B[ek];W[ck]
+;W[hd];B[di];W[cj];B[ek];W[ck];B[jc];W[ic];B[jd];W[pj];B[qh];W[qd]
+(
+;B[qc];W[qe];B[pc]
+(
+;W[ph]
+(
+;B[pi];W[qi];B[oi]
+(
+;W[qj]
+)
+(
+;PM[2]FG[259:];W[qg];B[rh];W[ri];B[rg];W[pg];B[rf];W[qf]
+)
+
+)
+(
+;PM[2]FG[259:];B[pg];W[qg];B[ri];W[pf];B[og];W[qi];B[rh];W[rj]
+)
+
+)
+(
+;PM[2]FG[259:];W[of];B[oh];W[mf];B[mh]
+)
+
+)
+(
+;PM[2]FG[259:];B[qe];W[pc];B[od];W[rc];B[re];W[ob];B[nb];W[qb]
+)
+
 )
 (
 ;PM[2]FG[259:];W[dj];B[fd];W[gd];B[fc];W[he];B[gc];W[hc];B[cb];W[be];B[bf];W[ad];B[gf];W[ge];B[hb];W[ib];B[ic];W[hd];B[gb];W[jc];B[db];W[cf]
