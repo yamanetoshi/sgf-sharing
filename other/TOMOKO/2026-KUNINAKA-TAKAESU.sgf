@@ -1,5 +1,5 @@
 
-(;GM[1]CA[UTF-8]AP[GOWrite:3.2.1]FF[4]ST[2]SZ[19]PB[ ]PM[2]FG[259:]PW[ ]GN[ ]
+(;SZ[19]ST[2]FF[4]AP[GOWrite:3.2.1]CA[UTF-8]GM[1]PM[2]PW[ ]PB[ ]GN[ ]FG[259:]
 ;B[pd];W[dc];B[dq];W[qq];B[ce];W[ed];B[nc];W[do]
 (
 ;B[co];W[cn];B[cp];W[dn];B[fq];W[ch];B[ee];W[fe];B[ef];W[cd]
@@ -27,6 +27,20 @@
 ;W[fc];B[gd];W[ge];B[hc];W[fd];B[he];W[km];B[ol]
 (
 ;W[pk];B[qp];W[rp];B[mp];W[lq];B[lm];W[dp];B[cq];W[kl];B[kj];W[ll];B[ml];W[cg];B[ke];W[gf];B[kh];W[lh];B[me];W[gh];B[fh]
+(
+;W[ne]
+(
+;B[bf];W[ad];B[ae];W[be];B[kf];W[le];B[bd];W[ac];B[kg]
+)
+(
+;PM[2]FG[259:];B[gq];W[hp]
+)
+
+)
+(
+;PM[2]FG[259:];W[er];B[fr];W[gk];B[fo];W[ik];B[hl];W[hk];B[jk];W[fj];B[fi];W[ej]
+)
+
 )
 (
 ;PM[2]FG[259:];W[ik];B[gk];W[im]
