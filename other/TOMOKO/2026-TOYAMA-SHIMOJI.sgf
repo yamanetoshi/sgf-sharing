@@ -1,5 +1,5 @@
 
-(;SZ[19]ST[2]FF[4]AP[GOWrite:3.2.1]CA[UTF-8]GM[1]PM[2]PW[ ]PB[ ]GN[ ]FG[259:]
+(;FF[4]ST[2]SZ[19]GM[1]CA[UTF-8]AP[GOWrite:3.2.1]FG[259:]PW[ ]PB[ ]GN[ ]PM[2]
 ;B[pp];W[pd];B[cp];W[dp];B[dq];W[co];B[ep];W[do];B[cq];W[dd]
 (
 ;B[qf];W[qq];B[pq];W[qp];B[qn];W[qo]
@@ -36,102 +36,130 @@
 (
 ;B[hb];W[qg];B[pe];W[oe];B[pg];W[of];B[rg];W[qh];B[rh];W[rd];B[ph]
 (
-;
+;W[hg]
+(
+;B[jf];W[jg];B[kg];W[kh];B[jh];W[ig];B[lh];W[ki];B[li];W[lg];B[kf]
+(
+;W[hi];B[kj];W[ji];B[jj];W[ii];B[jn];W[in];B[jm]
+(
+;W[im]
+(
+;B[jl];W[jo];B[il];
 )
 (
-;PM[2]FG[259:];W[jl]
+;FG[259:]PM[2];B[lm];W[jo];B[hl];W[il];B[lk];W[nn];B[hk];W[nl]
 )
 
 )
 (
-;PM[2]FG[259:];B[pg]
+;FG[259:]PM[2];W[jo]
 )
 
 )
 (
-;PM[2]FG[259:];W[gg];B[gh];W[hg]
+;FG[259:]PM[2];W[kj];B[lj];W[kk]
 )
 
 )
 (
-;PM[2]FG[259:];W[eg]
+;FG[259:]PM[2];B[hh];W[gg];B[jn];W[in];B[jm];W[jo];B[nn];W[ll];B[kk]
 )
 
 )
 (
-;PM[2]FG[259:];B[ce];W[de];B[cd];W[cg];B[cc];W[dg];B[eb]
+;FG[259:]PM[2];W[jl]
 )
 
 )
 (
-;PM[2]FG[259:];W[ce];B[df];W[fd]
+;FG[259:]PM[2];B[pg]
 )
 
 )
 (
-;PM[2]FG[259:];B[jn];W[in];B[nn];W[lm];B[nl]
+;FG[259:]PM[2];W[gg];B[gh];W[hg]
 )
 
 )
 (
-;PM[2]FG[259:];B[jo]
+;FG[259:]PM[2];W[eg]
 )
 
 )
 (
-;PM[2]FG[259:];W[jq];B[kr];W[jr];B[mo];W[gq]
+;FG[259:]PM[2];B[ce];W[de];B[cd];W[cg];B[cc];W[dg];B[eb]
 )
 
 )
 (
-;PM[2]FG[259:];B[lr];W[jq];B[kr];W[io];B[gn];W[nn];B[mo];W[mn];B[np]
+;FG[259:]PM[2];W[ce];B[df];W[fd]
 )
 
 )
 (
-;PM[2]FG[259:];W[mq];B[mo];W[lo];B[mm];W[kq]
+;FG[259:]PM[2];B[jn];W[in];B[nn];W[lm];B[nl]
 )
 
 )
 (
-;PM[2]FG[259:];B[kq];W[fo];B[fp];W[gp];B[gq];W[hp];B[hq];W[ip];B[mo]
+;FG[259:]PM[2];B[jo]
 )
 
 )
 (
-;PM[2]FG[259:];W[cf];B[dn];W[dm];B[cn];W[bo];B[bm];W[ck];B[bn]
+;FG[259:]PM[2];W[jq];B[kr];W[jr];B[mo];W[gq]
 )
 
 )
 (
-;PM[2]FG[259:];B[mo];W[kp];B[lo];W[hq];B[fq];W[jn];B[ip];W[ko];B[lm]
+;FG[259:]PM[2];B[lr];W[jq];B[kr];W[io];B[gn];W[nn];B[mo];W[mn];B[np]
 )
 
 )
 (
-;PM[2]FG[259:];W[qk];B[ro];W[rl];B[rp];W[rq];B[sr];W[qm]
+;FG[259:]PM[2];W[mq];B[mo];W[lo];B[mm];W[kq]
 )
 
 )
 (
-;PM[2]FG[259:];B[pl];W[pm];B[qm];W[ql];B[rl];W[qk];B[rk];W[ro];B[qj];W[pk];B[rm];W[pj];B[qi];W[qr]
+;FG[259:]PM[2];B[kq];W[fo];B[fp];W[gp];B[gq];W[hp];B[hq];W[ip];B[mo]
 )
 
 )
 (
-;PM[2]FG[259:];B[po];W[rn]
+;FG[259:]PM[2];W[cf];B[dn];W[dm];B[cn];W[bo];B[bm];W[ck];B[bn]
+)
+
+)
+(
+;FG[259:]PM[2];B[mo];W[kp];B[lo];W[hq];B[fq];W[jn];B[ip];W[ko];B[lm]
+)
+
+)
+(
+;FG[259:]PM[2];W[qk];B[ro];W[rl];B[rp];W[rq];B[sr];W[qm]
+)
+
+)
+(
+;FG[259:]PM[2];B[pl];W[pm];B[qm];W[ql];B[rl];W[qk];B[rk];W[ro];B[qj];W[pk];B[rm];W[pj];B[qi];W[qr]
+)
+
+)
+(
+;FG[259:]PM[2];B[po];W[rn]
 (
 ;B[dl]
 )
 (
-;PM[2]FG[259:];B[nc]
+;FG[259:]PM[2];B[nc]
 )
 
 )
 
 )
 (
-;PM[2]FG[259:];B[dl];W[eo];B[fp];W[fo];B[go];W[gn];B[hn];W[gm];B[ho]
+;FG[259:]PM[2];B[dl];W[eo];B[fp];W[fo];B[go];W[gn];B[hn];W[gm];B[ho]
 )
 
 )
